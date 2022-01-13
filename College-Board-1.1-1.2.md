@@ -1,5 +1,4 @@
 ## 1.1 Collaboration
-* Topic 1.1 Collaboration daily video 1
 * Effective collaboration produces a computing innovation that reflects the diversity of talents and perspectives of those who designed it.
 * Collaboration that includes diverse perspectives helps avoid bias in the development of computing innovations.
 * Effective collaboration teams practice interpersonal skills, including, but not limited to:
