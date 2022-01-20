@@ -1,8 +1,11 @@
 ## List of tech terms required to show year-to-date competency:
 
 * Binary/Hexadecimal, Bit, Nibble, Byte
-1. Binary: the base used for the most basic computer calculations.
+1. Binary: the base used for the most basic computer calculations. a group of bits "1" and "0"
 2. Hexadecimal: the base used for color codes.
+3. Bit: "1" and "0".
+4. Nibble: 4 bits become nibble. For example, 1100.
+5. Byte: 8 bits become a byte, 1024 bytes become 1 kb.
 
 * Data, Data Abstraction
 
