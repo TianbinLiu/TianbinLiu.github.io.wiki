@@ -25,7 +25,7 @@
 * Protocol, TCP/IP, HTTP, GET, POST
 1. Protocol
 1. TCP/IP: Every device which connects to the network has an IP.
-1. HTTP: Help users to find websites, and give a standard.
+1. HTTP:  An application protocol for distributed, collaborative, hypermedia information systems. (HTTP stands for Hypertext Transfer Protocol)
 1. GET: Run the program.
 1. POST: 
 
