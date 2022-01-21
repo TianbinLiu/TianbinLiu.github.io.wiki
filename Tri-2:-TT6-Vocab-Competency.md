@@ -8,7 +8,8 @@
 5. Byte: 8 bits become a byte, 1024 bytes become 1 kb.
 
 * Data, Data Abstraction
-Data: information, 
+Data: information that is stored in the computer
+Data abstraction: Hide/simplify data for users easier to view. For example, Lists allow for data abstraction
 
 * Lossless/Lossy Compression
 1. **Lossless compression** can store all the original data but **lossy compression** will lose some of the original data. They both can decrease the size of the file and **lossy compression** can decrease more size of the file than **lossless** but will lose some of the original data. For example, if we have 111100000110, we can decrease the length to be like 41502110(because we have four continuous 1 so we can write like 41 and five continuous 0 can be written like 50). That is an example of **lossless compression** and it doesn't lose any original data.
@@ -17,8 +18,12 @@ Data: information,
 1. Metadata is the data about data and change(delete) metadata will not change the data. And we can use it to find, organize, and manage information of data by providing additional information.
 
 * Computer Network, Parallel/Distributed computing
+1. Computer network: a type of computing system which allows sending and receiving data from different computer devices which connect to the network. The internet is built on the computer network.
+2. Parallel computing: This allows one computer device to divide one large program into several smaller programs so that the computer device can spend less time running the program by running several smaller programs at the same time. For example, If there are three programs, one needs to spend 20 minutes to run, one needs to spend 30 minutes, and the last one needs to spend 50 minutes. Parallel computing allows the device to run them at the same time. So we only need to spend 50 minutes to run the whole program. But if we don't use parallel computing and choose to run each program individually, we will need to spend 20+30+50=100 minutes to run the whole program.
+3. Distributed computing: This allows multiple computer devices to run the same program. Which is used when the program cannot run by one device.
 
 * Protocol, TCP/IP, HTTP, GET, POST
+
 
 * Library, Dependencies, Import
 
