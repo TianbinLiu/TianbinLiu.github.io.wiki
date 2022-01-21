@@ -26,8 +26,11 @@
 
 
 * Library, Dependencies, Import
+1. Library: a collection of functions that you can use in your own program, for example, if you want to use random numbers in your list. You can just type _ran(list)_ which saved much time. 
+
 
 * Web API, REST, FETCH, Async, Request, Response
+1. Web API: full name-Application program interface, 
 
 * Blueprints
 
@@ -41,6 +44,11 @@
 
 * OOP, Class, Attribute, Method, Object
 
+
 * CRUD
 
+
 * Sort, Search-Linear/Binary
+1. Sort: If we have a list of random numbers, the sort is used to order the number from lowest to highest. (The sort can be used in binary search).
+2. Linear search: If we have a list of numbers 1 to 100, and we need to search the number 49, the linear search allows us to search from the beginning of the list to the end which means we need to search for 49 times to search the number.
+3. Binary search: If we have a list of numbers 1 to 100, and we need to search the number 49, the binary search allows us to search from the middle of the list which is 50. And because 49 is less than 50, so we delete the number 50 to 100 and search again from the middle of the rest of the list which is 25. And then search again to get 37, and then search again to get 43, and then 46 and then 48 and finally 49. And we only need to search for 7 times. So most of the time, binary search is faster than linear search.
