@@ -8,9 +8,10 @@
 5. Byte: 8 bits become a byte, 1024 bytes become 1 kb.
 
 * Data, Data Abstraction
+Data: information, 
 
 * Lossless/Lossy Compression
-1. Lossless can store all the original data but lossy will lose some of the original data. They both can decrease the size of the file, and lossy can decrease more size of the file than lossless but will lose some of the original data. For example, if we have 111100000110, we can decrease the length to be like 41502110(because we have four continuous 1 so we can write like 41). That is an example of lossless and it doesn't lose any original data.
+1. **Lossless compression** can store all the original data but **lossy compression** will lose some of the original data. They both can decrease the size of the file and **lossy compression** can decrease more size of the file than **lossless** but will lose some of the original data. For example, if we have 111100000110, we can decrease the length to be like 41502110(because we have four continuous 1 so we can write like 41 and five continuous 0 can be written like 50). That is an example of **lossless compression** and it doesn't lose any original data.
 
 * Metadata
 1. Metadata is the data about data and change(delete) metadata will not change the data. And we can use it to find, organize, and manage information of data by providing additional information.
@@ -25,7 +26,9 @@
 
 * Blueprints
 
+
 * MVC
+
 
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 1. Procedures is a named group of programming instructions or codes, that may have parameters and return values. It is used to solve problems.
