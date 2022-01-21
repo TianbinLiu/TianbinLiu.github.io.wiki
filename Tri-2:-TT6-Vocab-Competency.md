@@ -12,7 +12,7 @@
 2. Data abstraction: Hide/simplify data for users easier to view. For example, Lists allow for data abstraction
 
 * Lossless/Lossy Compression
-1. **Lossless compression** can store all the original data but **lossy compression** will lose some of the original data. They both can decrease the size of the file and **lossy compression** can decrease more size of the file than **lossless** but will lose some of the original data. For example, if we have 111100000110, we can decrease the length to be like 41502110(because we have four continuous 1 so we can write like 41 and five continuous 0 can be written like 50). That is an example of **lossless compression** and it doesn't lose any original data.
+> **Lossless compression** can store all the original data but **lossy compression** will lose some of the original data. They both can decrease the size of the file and **lossy compression** can decrease more size of the file than **lossless** but will lose some of the original data. For example, if we have 111100000110, we can decrease the length to be like 41502110(because we have four continuous 1 so we can write like 41 and five continuous 0 can be written like 50). That is an example of **lossless compression** and it doesn't lose any original data.
 
 * Metadata
 1. Metadata is the data about data and change(delete) metadata will not change the data. And we can use it to find, organize, and manage information of data by providing additional information.
