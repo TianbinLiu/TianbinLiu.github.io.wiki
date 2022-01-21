@@ -27,6 +27,8 @@
 
 * Library, Dependencies, Import
 1. Library: a collection of functions that you can use in your own program, for example, if you want to use random numbers in your list. You can just type _ran(list)_ which saved much time. 
+2. Dependencies: 
+3. Import: allows users to transfer data from one to another object. For example, in the Blender, we can see a button name import, and it allows users to transfer the 3D model from one program to another. And we can also see the word "Import" in many places like some websites or software.
 
 
 * Web API, REST, FETCH, Async, Request, Response
