@@ -23,22 +23,25 @@
 3. Distributed computing: This allows multiple computer devices to run the same program. Which is used when the program cannot run by one device.
 
 * Protocol, TCP/IP, HTTP, GET, POST
-
+1. Protocol
+1. TCP/IP: Every device which connects to the network has an IP.
+1. HTTP: Help users to find websites, and give a standard.
+1. GET: Run the program.
+1. POST: 
 
 * Library, Dependencies, Import
 1. Library: a collection of functions that you can use in your own program, for example, if you want to use random numbers in your list. You can just type _ran(list)_ which saved much time. 
-2. Dependencies: 
+2. Dependencies: A program depends on another program, for example, if we use flash to build a game, then the game cannot leave the flash environment(like google had banned flash which cause the flash game cannot run on google, or If your computer doesn't have flash, then you can't run the flash game). Or If my website's function is based on an API of another website, and the website was banned, the API will not work which causes my website doesn't work too. That is dependencies.
 3. Import: allows users to transfer data from one to another object. For example, in the Blender, we can see a button name import, and it allows users to transfer the 3D model from one program to another. And we can also see the word "Import" in many places like some websites or software.
 
-
 * Web API, REST, FETCH, Async, Request, Response
-1. Web API: full name-Application program interface, 
+1. Web API: full name-Application program interface, an interface that helps programmers to interact with their products.
 
 * Blueprints
-
+1. Blueprints: this allows programmers to separate some of the functions from main.py to a new python file which made the code cleaner and easier to edit. 
 
 * MVC
-
+1. MVC: full name-"model, view, control". Something describes the relationships between viewer/user and web controller. 
 
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 1. Procedures is a named group of programming instructions or codes, that may have parameters and return values. It is used to solve problems.
@@ -48,7 +51,7 @@
 
 
 * CRUD
-
+1. CRUD: full name-"Create, Read, Update, Delete". For example, I **create **a list with numbers, and **read **the numbers of the list, and I can **update**(add) a new number into the list, and also I can * delete the number of the list.
 
 * Sort, Search-Linear/Binary
 1. Sort: If we have a list of random numbers, the sort is used to order the number from lowest to highest. (The sort can be used in binary search).
