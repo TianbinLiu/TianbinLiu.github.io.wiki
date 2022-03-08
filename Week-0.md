@@ -40,7 +40,7 @@ Rapid sharing of a program or running a program with a large number of users can
 
 
 ### 5.2 Digital Divide
-Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries.
+> Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries.
 The “digital divide” refers to differing access to computing devices and the Internet, based on socioeconomic, geographic, or demographic characteristics.
 The digital divide can affect both groups and individuals.
 The digital divide raises issues of equity, access, and influence, both globally and locally.
