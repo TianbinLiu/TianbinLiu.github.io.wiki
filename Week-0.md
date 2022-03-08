@@ -14,9 +14,11 @@ Advances in computing have generated and increased creativity in other fields, s
 **Multirotor **<br>
 	* Benefit - Deliveries, finding lost people, aerial photography is easy
 	* Harmful - flying  in unregulated zones is illegal and dangerous, privacy concerns.
+
 **Wii controller** <br>
 	* Benefit - Gets people active playing video games
 	* Harmful - Broken TV’s and injuries
+
 **3D Printers** <br>
 * Open-source software for the computer and printer
 * In schools and homes
