@@ -7,11 +7,13 @@ People create computing innovations <br>
 The way people complete tasks often changes to incorporate new computing innovations <br>
 Not every effect of a computing innovation is anticipated in advance. <br>
 A single effect can be viewed as both beneficial and harmful by different people or even by the same person. <br>
-Advances in computing have generated and increased creativity in other fields, such as medicine, engineering, communications, and the arts. <br>
-**Accelerometers **<br>
+Advances in computing have generated and increased creativity in other fields, such as medicine, engineering, communications, and the arts. <be>
+
+**Accelerometers ** <br>
 * Automobile industry drove price down
 * * Used for airbag deployment and lateral movement detection
-**Multirotor **<br>
+
+**Multirotor ** <br>
 	* Benefit - Deliveries, finding lost people, aerial photography is easy
 	* Harmful - flying  in unregulated zones is illegal and dangerous, privacy concerns.
 
