@@ -1,4 +1,7 @@
 ## Notes of Collegeboard video 5.1-5.2
+
+***
+
 ### 5.1 Beneficial and Harmful Effects
 People create computing innovations
 The way people complete tasks often changes to incorporate new computing innovations
