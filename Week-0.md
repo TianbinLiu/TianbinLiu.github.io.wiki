@@ -9,8 +9,8 @@ Not every effect of a computing innovation is anticipated in advance.
 A single effect can be viewed as both beneficial and harmful by different people or even by the same person.
 Advances in computing have generated and increased creativity in other fields, such as medicine, engineering, communications, and the arts.
 Accelerometers
-Automobile industry drove price down
-Used for airbag deployment and lateral movement detection
+* Automobile industry drove price down
+* * Used for airbag deployment and lateral movement detection
 Multirotor
 	Benefit - Deliveries, finding lost people, aerial photography is easy
 	Harmful - flying  in unregulated zones is illegal and dangerous, privacy concerns.
