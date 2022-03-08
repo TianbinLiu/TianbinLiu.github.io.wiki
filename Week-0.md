@@ -30,6 +30,7 @@ Advances in computing have generated and increased creativity in other fields, s
 * * Houses
 * * Shoes and jewelry
 * * Themselves
+
 Computing innovations can be used in ways that their creators had not originally intended. <br>
 Originally intended: <br>
 * The World Wide Web was originally intended only for rapid and easy exchange of information within the scientific community.
