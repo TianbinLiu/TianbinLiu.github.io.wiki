@@ -3,7 +3,7 @@
 ***
 
 ### 5.1 Beneficial and Harmful Effects
-People create computing innovations
+``People create computing innovations
 The way people complete tasks often changes to incorporate new computing innovations
 Not every effect of a computing innovation is anticipated in advance.
 A single effect can be viewed as both beneficial and harmful by different people or even by the same person.
