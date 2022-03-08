@@ -35,6 +35,10 @@ Responsible programmers try to consider the unintended ways tier computing innov
 It is not possible for a programmer to consider all the ways a computing innovation can be used.
 Rapid sharing of a program or running a program with a large number of users can result in significant impacts beyond the intended purpose or control of the programmer.
 
+
+***
+
+
 ### 5.2 Digital Divide
 Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries.
 The “digital divide” refers to differing access to computing devices and the Internet, based on socioeconomic, geographic, or demographic characteristics.
