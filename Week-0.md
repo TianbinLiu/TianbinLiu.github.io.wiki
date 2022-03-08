@@ -1,1 +1,44 @@
-## TPT 5.1-5.2
+## Notes of Collegeboard video 5.1-5.2
+### 5.1 Beneficial and Harmful Effects
+People create computing innovations
+The way people complete tasks often changes to incorporate new computing innovations
+Not every effect of a computing innovation is anticipated in advance.
+A single effect can be viewed as both beneficial and harmful by different people or even by the same person.
+Advances in computing have generated and increased creativity in other fields, such as medicine, engineering, communications, and the arts.
+Accelerometers
+Automobile industry drove price down
+Used for airbag deployment and lateral movement detection
+Multirotor
+	Benefit - Deliveries, finding lost people, aerial photography is easy
+	Harmful - flying  in unregulated zones is illegal and dangerous, privacy concerns.
+Wii controller
+	Benefit - Gets people active playing video games
+	Harmful - Broken TV’s and injuries
+3D Printers
+Open-source software for the computer and printer
+In schools and homes
+New classes developed for 3D printing
+Special 3D printers can make
+Organs/Prosthetics
+Houses
+Shoes and jewelry
+Themselves
+Computing innovations can be used in ways that their creators had not originally intended.
+Originally intended:
+The World Wide Web was originally intended only for rapid and easy exchange of information within the scientific community.
+Targeted advertising is used to help businesses, but it can be misused at both individual and aggregate levels.
+Machine learning and data mining have enabled innovation in medicine, business, and science, but information discovered in this way has also been used to discriminate against groups of individuals.
+Responsible programmers try to consider the unintended ways tier computing innovations can be used and the potential beneficial and harmful effects of these new uses.
+It is not possible for a programmer to consider all the ways a computing innovation can be used.
+Rapid sharing of a program or running a program with a large number of users can result in significant impacts beyond the intended purpose or control of the programmer.
+
+### 5.2 Digital Divide
+Internet access varies between socioeconomic, geographic, and demographic characteristics, as well as between countries.
+The “digital divide” refers to differing access to computing devices and the Internet, based on socioeconomic, geographic, or demographic characteristics.
+The digital divide can affect both groups and individuals.
+The digital divide raises issues of equity, access, and influence, both globally and locally.
+The digital divide is affected by the actions of individuals, organizations, and governments.
+Demographics include, but not isolated to:
+Age
+Religion
+
