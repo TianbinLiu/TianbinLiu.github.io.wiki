@@ -38,8 +38,12 @@ Originally intended: <br>
 * Machine learning and data mining have enabled innovation in medicine, business, and science, but information discovered in this way has also been used to discriminate against groups of individuals.
 Responsible programmers try to consider the unintended ways tier computing innovations can be used and the potential beneficial and harmful effects of these new uses. <br>
 It is not possible for a programmer to consider all the ways a computing innovation can be used.
-Rapid sharing of a program or running a program with a large number of users can result in significant impacts beyond the intended purpose or control of the programmer. <br>
+Rapid sharing of a program or running a program with a large number of users can result in significant impacts beyond the intended purpose or control of the programmer. <be>
 
+> ### GitHub pages action
+1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+
+2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
 ***
 
