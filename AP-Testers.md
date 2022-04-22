@@ -1,4 +1,4 @@
-# Finals-Quiz1 score/50 and corrections
+# Finals-Quiz1 score43/50 and corrections
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Final1Correction.png?raw=true)
 ### Q1 Ability to process large data sets
 
@@ -13,17 +13,17 @@
 ***
 
 
-# Finals-Quiz2 score/50 and corrections
+# Finals-Quiz2 score46/50 and corrections
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Final2Correction.png?raw=true)
 
 
 ***
 
 
-# Finals-Quiz1 score/50 and reflections
+# Finals-Quiz1 score43/50 and reflections
 
 
 ***
 
 
-# Finals-Quiz2 score/50 and reflections
+# Finals-Quiz2 score46/50 and reflections
