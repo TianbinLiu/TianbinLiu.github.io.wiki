@@ -7,6 +7,6 @@
 ### Correct Answer: B, How many programming statements the program contains
 ### Reason: </br>
 
-![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q1.png?raw=true)
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/R1.png?raw=true)
 
 # Finals-Quiz2 score/50 and reflections
