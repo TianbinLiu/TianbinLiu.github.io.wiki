@@ -10,6 +10,12 @@
     <td></td>
     <td></td>
    </tr>
+
+   <tr>
+    <td></td>
+    <td>Monday</td>
+    <td></td>
+   </tr>
    
    <tr>
     <td>5</td>
