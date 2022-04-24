@@ -13,6 +13,9 @@
 
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q6.png?raw=true)
 
+### Correct Answer: C, V
+### Reason: </br>
+
 ***
 
 
