@@ -14,8 +14,16 @@
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q6.png?raw=true)
 
 ### Correct Answer: C, V
-### Reason: </br>
 
+### Q12 input data needed by updated system
+
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q12.1.png?raw=true)
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q12.2.png?raw=true)
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q12.3.png?raw=true)
+
+### Correct Answer: A, I only
+### Reason: </br>
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/R12.png?raw=true)
 ***
 
 
