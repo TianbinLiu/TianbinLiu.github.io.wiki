@@ -9,7 +9,7 @@
     <td>4</td>
     <td>Monday</td>
     <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/7">Crossover grading/Review Ticket</a> <br>
-    Try to solve problem about show user data in navbar</td>
+    Try to solve problem about how to show user data in navbar</td>
    </tr>
 
    <tr>
@@ -22,25 +22,29 @@
    <tr>
     <td></td>
     <td>Wesnesday</td>
-    <td></td>
+    <td>Code Code Code<br>
+    Keep trying to solve problem about how to show user data in navbar</a></td>
    </tr>
 
    <tr>
     <td></td>
     <td>Thursday</td>
-    <td></td>
+    <td><a href="https://apclassroom.collegeboard.org/103/assessments/results/45806323/performance">Finals-Quiz2</a> <br>
+    <a href="https://github.com/TianbinLiu/Tianbin-Github/wiki/AP-Testers#finals-quiz2-score4650-and-corrections">Finals-Quiz2 Corrections</a></td>
    </tr>
 
    <tr>
     <td></td>
     <td>Friday</td>
-    <td></td>
+    <td><a href="https://apclassroom.collegeboard.org/103/assignments?highlightElement=pzyh2epgw4&status=assigned"></a>(Optional)Watch collegeboard videos<br>
+    Keep trying to solve problem about how to show user data in navbar and then give up</td>
    </tr>
    
    <tr>
     <td>5</td>
     <td>Monday</td>
-    <td></td>
+    <td><a href=""></a> <br>
+    <a href=""></a></td>
    </tr>
    
    <tr>
