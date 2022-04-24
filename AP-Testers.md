@@ -30,6 +30,20 @@
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/R23.png?raw=true)
 
 
+### Q24 contents of an Internet packet
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q24.png?raw=true)
+### Correct Answer: A, Each packet contains data to be transmitted, along with metadata containing information used for routing the data.
+
+
+### Q28 Data compression and its use
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q28.png?raw=true)
+### Correct Answer: D, There are trade-offs involved in choosing a compression technique for storing and transmitting data.
+
+
+### Q30 Digital certificates in web browsers
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q30.png?raw=true)
+### Correct Answer: A, I only.
+
 ***
 
 # Finals-Quiz2 score46/50 and corrections
