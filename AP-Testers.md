@@ -49,13 +49,3 @@
 # Finals-Quiz2 score46/50 and corrections
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Final2Correction.png?raw=true)
 
-***
-
-
-# Finals-Quiz1 score43/50 and reflections
-
-
-***
-
-
-# Finals-Quiz2 score46/50 and reflections
