@@ -36,7 +36,7 @@
    <tr>
     <td></td>
     <td>Friday</td>
-    <td><a href="https://apclassroom.collegeboard.org/103/assignments?highlightElement=pzyh2epgw4&status=assigned"></a>(Optional)Watch collegeboard videos<br>
+    <td><a href="https://apclassroom.collegeboard.org/103/assignments?highlightElement=pzyh2epgw4&status=assigned"></a>Watch collegeboard videos and take notes in individual Github Page<br>
     Keep trying to solve problem about how to show user data in navbar and then give up</td>
    </tr>
    
