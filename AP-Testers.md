@@ -73,3 +73,5 @@
 ### Q31 Color represented by binary triplet
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2Q31.png?raw=true)
 ### Correct Answer: A, Ivory
+### Reason: Because I didn't see that the question is multiple choice. </br>
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2R31.png?raw=true)
