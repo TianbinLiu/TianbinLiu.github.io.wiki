@@ -50,9 +50,26 @@
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Final2Correction.png?raw=true)
 
 
-### Q1 Q1 Ability of parallel solution to improve efficiency
+### Q1 Ability of parallel solution to improve efficiency
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2Q1.png?raw=true)
 ### Correct Answer: D, The efficiency of a solution that can be broken down into parallel portions is still limited by a sequential portion.
 ### Reason: </br>
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2R1.png?raw=true)
 
+
+### Q8 Advantages of open source software
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2Q8.png?raw=true)
+### Correct Answer: C, The original developer of open-source software provides free or low-cost support for users installing and running the software.
+### Reason: </br>
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2R8.png?raw=true)
+
+
+### Q11 Analyzing weather photos 
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2Q11.png?raw=true)
+### Correct Answer: A and D(missing D), A-Determining the chronological order of the photos. D-Determining whether two photos were taken at the same location on different days.
+### Reason: Because I didn't see that the question is multiple choice. </br>
+
+
+### Q31 Color represented by binary triplet
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2Q31.png?raw=true)
+### Correct Answer: A, Ivory
