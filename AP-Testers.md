@@ -49,3 +49,10 @@
 # Finals-Quiz2 score46/50 and corrections
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Final2Correction.png?raw=true)
 
+
+### Q1 Q1 Ability of parallel solution to improve efficiency
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2Q1.png?raw=true)
+### Correct Answer: D, The efficiency of a solution that can be broken down into parallel portions is still limited by a sequential portion.
+### Reason: </br>
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2R1.png?raw=true)
+
