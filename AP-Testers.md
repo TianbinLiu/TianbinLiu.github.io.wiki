@@ -9,6 +9,9 @@
 
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/R1.png?raw=true)
 
+### Q6 ASCII character with hexadecimal
+
+![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/Q6.png?raw=true)
 
 ***
 
