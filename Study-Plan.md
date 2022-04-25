@@ -37,7 +37,7 @@
     <td></td>
     <td>Friday</td>
     <td><a href="https://apclassroom.collegeboard.org/103/assignments?highlightElement=pzyh2epgw4&status=assigned"></a>Watch collegeboard videos and take notes in individual Github Page<br>
-    Keep trying to solve problem about how to show user data in navbar and then give up. Also watched one of the CB video and took notes<a href="/CB/AAP3">AAP-3</a><br>
+    Keep trying to solve problem about how to show user data in navbar and then give up. Also watched one of the CB video and took notes<a href="https://tianbinliu.github.io/CB/AAP3">AAP-3</a><br>
     Reflection: I think I need to work more on coding and improve my skill. </td>
    </tr>
    
