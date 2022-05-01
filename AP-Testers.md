@@ -79,3 +79,9 @@
 ***
 # Finals-Weeks2-Quiz3 score46/50 and corrections
 ![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3.png?raw=true)
+
+### Q8 Algorithm to select two students from thirty
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3Q8.png?raw=true)
+### Correct Answer: D
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3R8.png?raw=true)
