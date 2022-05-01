@@ -85,3 +85,16 @@
 ### Correct Answer: D
 ### Reason: </br>
 ![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3R8.png?raw=true)
+
+### Q44 Abstraction with procedures Square and Cube
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3Q44.png?raw=true)
+### Correct Answer: D, Procedure Power (n ,m), which returns the value N raised to the m power
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3R44.png?raw=true)
+
+### Q46 Examples of symmetric encryption 
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3Q46.png?raw=true)
+### Correct Answer: B, Finn and Gwen develop a system that maps each letter of the alphabet to a unique symbol using a secret key. Finn uses the key to write a message to Gwen where each letter is replaced with the corresponding symbol. Gwen uses the key to map each symbol back to the original letter.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3R46.png?raw=true)
+
