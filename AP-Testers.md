@@ -75,3 +75,7 @@
 ### Correct Answer: A, Ivory
 ### Reason: Because I didn't see that the question is multiple choice. </br>
 ![](https://github.com/TianbinLiu/Tianbin-Github/blob/github_pages/images/T2R31.png?raw=true)
+
+***
+# Finals-Weeks2-Quiz3 score46/50 and corrections
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3.png?raw=true)
