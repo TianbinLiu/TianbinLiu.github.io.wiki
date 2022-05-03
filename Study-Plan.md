@@ -44,32 +44,37 @@
    <tr>
     <td>5</td>
     <td>Monday</td>
-    <td><a href=""></a> <br>
-    <a href=""></a></td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/8"></a>Review Ticket<br>
+    add menu into my create task project</a></td>
    </tr>
    
    <tr>
     <td></td>
     <td>Tuesday</td>
-    <td></td>
+    <td><a href="https://apclassroom.collegeboard.org/103/assessments/results/46063385/performance">Finals-week2-Quiz3</a> <br>
+    <a href="https://github.com/TianbinLiu/TianbinLiu.github.io/wiki/AP-Testers#finals-weeks2-quiz3-score4650-and-corrections">Finals-week2-Quiz3 Corrections</a></td>
    </tr>
 
    <tr>
     <td></td>
     <td>Wesnesday</td>
-    <td></td>
+    <td>Code Code Code <br>
+    Working on create task, add replit code into intelliJ, add index.html with video background. Add a random game website generator.</td>
    </tr>
 
    <tr>
     <td></td>
     <td>Thursday</td>
-    <td></td>
+    <td>Code Code Code <br>
+    Keep working on create task, remove random game website generator because it is no necessary, add lives systems into hangman game</td>
    </tr>
 
    <tr>
     <td></td>
     <td>Friday</td>
-    <td></td>
+    <td>Code Code Code, ASI <br>
+    Keep working on create task, fix hangman game so that it can define the game is win or lose, create an input which allow user to type their username <br>
+   Study reflection: Need more study of localstorage and add it into my hangman game so that it can record users' username and their scores, then update the history high scores if users get over the highest scores.</td>
    </tr>
 
    <tr>
