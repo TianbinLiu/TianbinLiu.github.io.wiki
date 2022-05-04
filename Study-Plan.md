@@ -66,33 +66,33 @@
     <td></td>
     <td>Thursday</td>
     <td>Code Code Code <br>
-    Keep working on create task, remove random game website generator because it is no necessary, add lives systems into hangman game</td>
+    Keep working on create task, remove random game website generator because it is not necessary, add lives systems into hangman game</td>
    </tr>
 
    <tr>
     <td></td>
     <td>Friday</td>
     <td>Code Code Code, ASI <br>
-    Keep working on create task, fix hangman game so that it can define the game is win or lose, create an input which allow user to type their username <br>
+    Keep working on create task, fix hangman game so that it can define the game is win or lose, create an input that allow user to type their username <br>
    Study reflection: Need more study of localstorage and add it into my hangman game so that it can record users' username and their scores, then update the history high scores if users get over the highest scores.</td>
    </tr>
 
    <tr>
     <td>6</td>
     <td>Monday</td>
-    <td></td>
+    <td>Continue with the create task, do the create task requirement, record video, and submit today before 9 pm.</td>
    </tr>
 
    <tr>
     <td></td>
     <td>Tuesday</td>
-    <td></td>
+    <td>Crossover Graded</td>
    </tr>
 
    <tr>
     <td></td>
     <td>Wesnesday</td>
-    <td></td>
+    <td>Collegeboard Quiz3 </td>
    </tr>
 
    <tr>
