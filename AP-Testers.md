@@ -98,3 +98,13 @@
 ### Reason: </br>
 ![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ3R46.png?raw=true)
 
+***
+
+# Finals-Week3-Quiz5 score41/50 and corrections
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5.png?raw=true)
+
+### Q6 Use of databases to display animal information
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q6.png?raw=true)
+### Correct Answer: C, Both databases are needed. Each database can be searched by animal name to find all information to be displayed.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R6.png?raw=true)
