@@ -105,7 +105,7 @@
    <tr>
     <td></td>
     <td>Friday</td>
-    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/10">Crossover grading/Review Ticket</a> <br></td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/10">AP Exams Week 1 Crossover grading/Review Ticket </a> <br></td>
    </tr>
 
    <tr>
