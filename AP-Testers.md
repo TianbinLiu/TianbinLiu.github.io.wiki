@@ -108,3 +108,59 @@
 ### Correct Answer: C, Both databases are needed. Each database can be searched by animal name to find all information to be displayed.
 ### Reason: </br>
 ![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R6.png?raw=true)
+
+
+### Q15 Comparing loop algorithms
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q15.png?raw=true)
+### Correct Answer: C, Program A and program B display the same number of values, but the values differ.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R15.png?raw=true)
+
+
+### Q17 Compare execution times of two versions
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q17.png?raw=true)
+### Correct Answer: D, Version II requires approximately 5 more minutes to execute than version I.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R17.png?raw=true)
+
+
+### Q18 Statement about public key encryption 
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q18.png?raw=true)
+### Correct Answer: A, Public key encryption enables parties to initiate secure communications through an open medium, such as the Internet, in which there might be eavesdroppers.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R18.png?raw=true)
+
+
+### Q36 Transfer a file on a Web server
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q36.png?raw=true)
+### Correct Answer: A, The file is broken into packets for transmission. The packets must be reassembled upon receipt.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R36.png?raw=true)
+
+
+### Q38 Completing robot code by adding if statement 
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q38.png?raw=true)
+### Correct Answer: A
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R38.png?raw=true)
+
+
+### Q43 True statement about the Internet 
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q43.png?raw=true)
+### Correct Answer: B, The Internet is designed to scale to support an increasing number of users.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R43.png?raw=true)
+
+
+### Q44 Use of a rogue access point 
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q44.png?raw=true)
+### Correct Answer: A, An unauthorized individual gains the ability to view network traffic by connecting to a network router that uses weak or no security measures.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R44.png?raw=true)
+
+
+### Q48 Role of certificate authorities 
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5Q48.png?raw=true)
+### Correct Answer: D, A certificate authority verifies the authenticity of encryption keys used in secured communications.
+### Reason: </br>
+![](https://github.com/TianbinLiu/TianbinLiu.github.io/blob/github_pages/images/FWQ5R48.png?raw=true)
