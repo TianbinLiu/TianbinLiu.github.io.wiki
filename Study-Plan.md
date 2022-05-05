@@ -86,7 +86,7 @@
    <tr>
     <td></td>
     <td>Tuesday</td>
-    <td>Crossover Graded</td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/8">Crossover Graded/Review Ticket</a></td>
    </tr>
 
    <tr>
@@ -105,7 +105,7 @@
    <tr>
     <td></td>
     <td>Friday</td>
-    <td></td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/9">Crossover grading/Review Ticket</a> <br></td>
    </tr>
 
    <tr>
