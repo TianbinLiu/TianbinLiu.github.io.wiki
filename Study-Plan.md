@@ -98,7 +98,8 @@
    <tr>
     <td></td>
     <td>Thursday</td>
-    <td></td>
+    <td>None.  <br>
+[Final week2 Quiz5 Corrections 41/50](https://github.com/TianbinLiu/TianbinLiu.github.io/wiki/AP-Testers#finals-week3-quiz5-score4150-and-corrections)</td>
    </tr>
 
    <tr>
