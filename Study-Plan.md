@@ -44,7 +44,7 @@
    <tr>
     <td>5</td>
     <td>Monday</td>
-    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/9"></a>Review Ticket<br>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/8"></a>Review Ticket<br>
     add menu into my create task project</a></td>
    </tr>
    
@@ -86,7 +86,7 @@
    <tr>
     <td></td>
     <td>Tuesday</td>
-    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/8">Crossover Graded/Review Ticket</a></td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/9">Crossover Graded/Review Ticket</a></td>
    </tr>
 
    <tr>
@@ -105,7 +105,7 @@
    <tr>
     <td></td>
     <td>Friday</td>
-    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/9">Crossover grading/Review Ticket</a> <br></td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/10">Crossover grading/Review Ticket</a> <br></td>
    </tr>
 
    <tr>
