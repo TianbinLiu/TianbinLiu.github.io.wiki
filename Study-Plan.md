@@ -105,7 +105,8 @@
    <tr>
     <td></td>
     <td>Friday</td>
-    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/10">AP Exams Week 1 Crossover grading/Review Ticket </a> <br></td>
+    <td><a href="https://github.com/TianbinLiu/Tianbin-Github/issues/10">AP Exams Week 1 Crossover grading/Review Ticket </a> <be>
+    Study reflection: Watch more collegeboard video and restudy the Quiz 5 corretions. And also I need to prepare for my AP Test on next week</td>
    </tr>
 
    <tr>
